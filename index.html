@@ -1,13 +1,22 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>posefit</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>PoseFit</title>
+  <style>
+    body { margin: 0; background: #111; color: #fff; font-family: sans-serif; text-align: center; }
+    .wrap { position: relative; display: inline-block; margin-top: 10px; }
+    video, canvas { width: 640px; height: 480px; transform: scaleX(-1); }
+    canvas { position: absolute; left: 0; top: 0; }
+  </style>
+</head>
+<body>
+  <h1>PoseFit</h1>
+  <div class="wrap">
+    <video id="video" autoplay playsinline muted></video>
+    <canvas id="canvas" width="640" height="480"></canvas>
+  </div>
+  <p id="status">Model yükleniyor...</p>
+  <script type="module" src="/src/main.js"></script>
+</body>
 </html>
